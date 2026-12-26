@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center"><img alt="Saint Systems banner" src="https://github.com/saintrielle/Saintrielle/releases/download/profile-assets/saint-systems-banner.jpg" width="100%"></p>
+<p align="center"><img alt="Saint Systems: games, apps, AI tools and Discord systems" src="assets/saint-banner.jpg" width="100%"></p>
 
 # Saint
 
