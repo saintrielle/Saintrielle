@@ -1,57 +1,70 @@
 <div align="center">
 
-<p align="center"><img alt="Saint Systems: games, apps, AI tools and Discord systems" src="assets/saint-banner.jpg" width="100%"></p>
+<img alt="Saint Systems: games, apps, AI tools and Discord systems" src="assets/saint-banner.jpg" width="100%">
 
-# Saint
+### ✦ I build the systems guilds rally around, and the worlds they get lost in. ✦
 
-**I build Discord tools, websites, database applications and automations that people actually use.**
-
-[saintbot.org](https://saintbot.org) · Discord: Saintrielle · English, French, Filipino
+[**saintbot.org**](https://saintbot.org) &nbsp;·&nbsp; Discord: **Saintrielle** &nbsp;·&nbsp; English · French · Filipino
 
 </div>
 
----
+<br>
 
-## Featured
+## ✦ Saint Relayer
 
-### [Saint Relayer](https://saintbot.org)
+> **One voice. Every squad.**
 
-A free Discord voice relay for MMO guilds. A shotcaller speaks in one channel and is heard in several, with controlled talkback for party leads and an optional multi-shotcaller mode. It does not record voice.
+A free Discord voice relay for MMO guilds. The shotcaller speaks once and is heard across every channel, party leads can talk back under control, and nothing is recorded.
 
-Used by multiple guilds, including in **Throne and Liberty EU** and **Aion 2**.
+Used by multiple guilds, including in **Throne and Liberty EU** and **Aion 2**. → [saintbot.org](https://saintbot.org)
 
-### [Saint's Crew World](https://github.com/saintrielle/saints-crew-world)
+## ✦ The Realm of Highcrown
 
-A desktop app that shows real AI-assisted project work as a pixel world. It connects Codex / ChatGPT, Claude or Gemini to a project, with read-only exploration, guarded edits and approval prompts. MIT licensed.
+> **A kingdom without its king.**
 
-<p align="center"><img alt="Saint's Crew World characters" src="https://raw.githubusercontent.com/saintrielle/saints-crew-world/main/renderer/assets/characters.png" width="72%"></p>
+A semi-realistic 3D action RPG with an open world, built in Godot and Blender. `In the forge`
 
-## More projects
+## ✦ SaintX
 
-| Project | What it does | Status |
-| --- | --- | --- |
-| Saint Builder | Sets up a Discord server from ready-made blueprints: roles, channels, permissions, embeds | Active |
-| Saint Teams | Group, role and activity organization for communities | In progress |
-| LyricEngine Pro | Turns a song into an animated lyric video, in 16:9 or 9:16 | Built |
-| SQL and automation tools | Query helpers, database apps and job automations | Private |
+> **Build bigger. Burn fewer tokens.**
 
-## What I work with
+Claude, Codex and Gemini working together on one project, in one desktop app. Built on the open-source Mcode (MIT). `In development · private for now`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## ✦ The Saint Suite
 
-- **Web:** simple clean sites and scroll-animated ones, admin dashboards, database-driven apps
-- **Mobile:** iOS and Android apps
-- **Automation:** Discord bots, OAuth onboarding, slash commands, workflow tools
-- **AI-assisted development:** Claude, Codex, Gemini
-- **Design and video:** Figma, Photoshop, Premiere Pro, Final Cut Pro
+| | What it does | Status |
+| :-- | :-- | :-- |
+| **Saint Builder** | Turns an empty Discord server into a full community from a blueprint | `Active` |
+| **Saint Teams** | Brings order to groups, roles and activity | `In progress` |
+| [**Saint's Crew World**](https://github.com/saintrielle/saints-crew-world) | Real AI-assisted project work, seen as a living pixel world | `Open source` |
+
+<p align="center"><img alt="Saint's Crew World characters" src="https://raw.githubusercontent.com/saintrielle/saints-crew-world/main/renderer/assets/characters.png" width="60%"></p>
+
+## ✦ Arsenal
+
+<div align="center">
+
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=8b7cf6" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=8b7cf6" />
+<img alt="React" src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=8b7cf6" />
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=8b7cf6" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=8b7cf6" />
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=8b7cf6" />
+<img alt="Godot" src="https://img.shields.io/badge/Godot-0d1117?style=for-the-badge&logo=godotengine&logoColor=8b7cf6" />
+<img alt="Blender" src="https://img.shields.io/badge/Blender-0d1117?style=for-the-badge&logo=blender&logoColor=8b7cf6" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=8b7cf6" />
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=8b7cf6" />
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=8b7cf6" />
+<img alt="Git" src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=8b7cf6" />
+
+**Web** · **iOS & Android** · **Discord automation** · **AI-assisted development** · **Design & video**
+
+</div>
+
+<br>
+
+<div align="center">
+
+*Built quietly. Used loudly.* ✦
+
+</div>
